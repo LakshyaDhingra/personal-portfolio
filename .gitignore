@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Résumé contains a phone number; add a public version before committing
+assets/resume.pdf

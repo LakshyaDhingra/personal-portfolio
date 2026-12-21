@@ -1,0 +1,9 @@
+{
+  "name": "lakshya-fm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Record-store themed developer portfolio in vanilla JavaScript modules.",
+  "scripts": {
+    "start": "npx --yes serve -l 3000 ."
+  }
+}

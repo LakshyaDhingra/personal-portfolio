@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshya Dhingra · Software Engineer</title>
+<meta name="description" content="Lakshya Dhingra: Computer Science at Arizona State University. Full-stack apps, cloud and AI agents.">
+<meta property="og:title" content="Lakshya Dhingra · Software Engineer">
+<meta property="og:description" content="Software engineer. Projects, experience and skills.">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo" id="logo" aria-label="Home"><span class="logo-disc"><b>LD</b></span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <div class="wrap">
+    <header class="hero" id="hero"></header>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+  <section id="about" class="wrap">
+    <p class="eyebrow">01</p>
+    <h2>About</h2>
+    <div class="liner reveal" id="liner"></div>
+  </section>
+
+  <section id="projects" class="wrap">
+    <p class="eyebrow">02</p>
+    <h2>Projects</h2>
+    <p class="section-intro">Hackathon and personal builds. Hover a sleeve to preview the record, and click it for details.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="crate" id="crateGrid"></div>
+  </section>
+
+  <section id="experience" class="wrap">
+    <p class="eyebrow">03</p>
+    <h2>Experience</h2>
+    <p class="section-intro">Internships and leadership roles, most recent first.</p>
+    <ol class="tracklist reveal" id="jobs"></ol>
+  </section>
+
+  <section id="skills" class="wrap">
+    <p class="eyebrow">04</p>
+    <h2>Skills</h2>
+    <p class="section-intro">Pick a cassette and load it into the deck to see that skill set.</p>
+    <div class="tapes reveal" id="tapes"></div>
+  </section>
+
+  <section id="education" class="wrap">
+    <p class="eyebrow">05</p>
+    <h2>Education</h2>
+    <div class="bonus reveal" id="edu"></div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <p class="eyebrow">06</p>
+    <h2>Contact</h2>
+    <div class="contact reveal" id="contactBody"></div>
+  </section>
+
+  <footer><span id="foot"></span></footer>
+</main>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <div class="modal" id="modalBody"></div>
+</dialog>
+
+<div class="nowbar" role="status" aria-live="polite">
+  <div class="progress" id="progress"></div>
+  <div class="mini"></div>
+  <div class="t" id="nowText"></div>
+  <button type="button" class="nb-stop" id="nbStop" hidden>Stop audio</button>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+
+<noscript><p style="padding:40px;text-align:center">This site needs JavaScript to display its content.</p></noscript>
+</body>
+</html>
