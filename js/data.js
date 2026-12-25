@@ -15,7 +15,9 @@ export const profile = {
   github: "https://github.com/LakshyaDhingra",
   linkedin: "https://www.linkedin.com/in/lakshya-dhingra",
   resume: "assets/resume.pdf",
-  photo: "", // e.g. "assets/me.jpg". Leave "" to show your initial.
+  // Your photo: drop assets/photo.jpg (or .png / .webp) in and it shows up automatically.
+  // It's git-ignored. Set a different path here only if you want to use another file.
+  photo: "",
   status: "Open to Summer 2027 internships & new-grad roles",
 };
 
@@ -74,13 +76,13 @@ export const projects = [
     title: "This Portfolio", year: "2026", event: "Personal project", category: "Personal",
     c1: "#d9c7a3", c2: "#7a2e2e", pattern: "split",
     blurb:
-      "The site you're on: an interactive portfolio in vanilla JavaScript modules, with no framework and every sound synthesized in the browser.",
+      "The site you're on: an interactive 3D portfolio built with Three.js and vanilla JavaScript modules, with every sound synthesized in the browser.",
     highlights: [
       "Content rendered from a single data module",
       "Generative audio and mechanical sound effects built with the Web Audio API",
-      "Pointer-driven tilt and lighting effects in plain CSS and JavaScript",
+      "Real-time 3D scene with soft shadows, spring physics and object picking",
     ],
-    stack: ["JavaScript", "CSS", "Web Audio API"],
+    stack: ["JavaScript", "Three.js", "WebGL", "Web Audio API"],
     live: "", code: "https://github.com/LakshyaDhingra",
   },
 ];
